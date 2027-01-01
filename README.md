@@ -92,9 +92,9 @@ Related-project links, repeated clicks, and browser Back/Forward use the same
 fragment navigation. Unknown section fragments retain normal browser behavior.
 
 The footer names the current Passport and preserves the existing Sports,
-Adventures, and Personal Atlas destinations. The unpublished sibling Passport
-is labeled **In development**, without a speculative public URL. Activating it
-requires a separately verified launch change and an updated navigation contract.
+Adventures, and Personal Atlas destinations. All four Passports
+(Work, Culture, Sports and Adventure) are live and link to each other. Changing a
+destination requires an updated navigation contract.
 The component is static HTML and has no cross-repository JavaScript or data
 dependency. Each Passport retains its own content, styling, and release process.
 

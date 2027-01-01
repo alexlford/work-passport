@@ -107,8 +107,7 @@ try {
     })));
     assert.equal(passportItems.length, 5);
     assert.deepEqual(passportItems.filter(item => item.current === 'true').map(item => item.id), ['work']);
-    assert.ok(passportItems.find(item => item.id === 'culture').text.includes('In development'));
-    assert.equal(passportItems.find(item => item.id === 'culture').href, null);
+    assert.equal(passportItems.find(item => item.id === 'culture').href, 'https://culture.alexlford.com');
     assert.ok(passportItems.every(item => item.height >= 44), 'Passport touch targets');
     await passportNav.locator('[data-passport="sports"]').focus();
     await page.keyboard.press('Tab');

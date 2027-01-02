@@ -156,6 +156,9 @@ def main():
     page = Page()
     page.feed((ROOT / "index.html").read_text())
     require(len(page.ids) == len(set(page.ids)), "index.html: duplicate element IDs")
+    # The owner keeps this site out of search engines.
+    require('<meta name="robots" content="noindex, nofollow">' in (ROOT / "index.html").read_text(),
+            "index.html: missing noindex robots tag")
     hosts = {"programs-grid", "conference-list", "chapters-grid", "awards-grid",
              "recognitions-grid", "role-timeline", "publications-list", "academic-affiliations"}
     require(hosts <= set(page.ids), "index.html: missing data section")

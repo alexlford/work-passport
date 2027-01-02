@@ -83,6 +83,12 @@ The uploaded ZIP contains original letters, conference attendance and paper reco
 
 
 
+## Search engines
+
+The owner keeps all four Passports out of search engines. `index.html` carries
+`noindex, nofollow` and `scripts/validate.py` requires it. `robots.txt` must keep
+allowing crawling, because a search engine has to open the page to read the tag.
+
 ## Independent Passport navigation
 
 Project links such as `index.html#rgs-a` reveal and focus their target after
